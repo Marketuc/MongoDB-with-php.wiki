@@ -82,9 +82,6 @@ return [
 ✅ 5. Connecting Using the Config File
 In your main file (e.g., index.php):
 
-php
-Copy
-Edit
 <?php
 require 'vendor/autoload.php';
 
@@ -103,3 +100,4 @@ $result = $collection->find();
 foreach ($result as $doc) {
     echo $doc['name'] ?? 'No name', "<br>";
 }
+?>
