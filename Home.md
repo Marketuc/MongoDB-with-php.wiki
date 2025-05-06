@@ -22,33 +22,7 @@ php -m | grep mongodb
 **## ✅ 2. Use MongoDB in Plain PHP**
 Install Composer library:
 
-composer require mongodb/mongodb
-
-Example PHP code:
-
-`<?php`
-`require 'vendor/autoload.php';`
-
-`$client = new MongoDB\Client("mongodb://localhost:27017");`
-
-`$collection = $client->mydb->users;`
-
-`// Insert a document`
-`$insertResult = $collection->insertOne([`
-    `'name' => 'John Doe',`
-    `'email' => 'john@example.com',`
-`]);`
-
-`echo "Inserted with Object ID '{$insertResult->getInsertedId()}'";`
-
-`// Query`
-`$result = $collection->find();`
-
-`foreach ($result as $document) {`
-    `echo $document['name'], "\n";`
-`}`
-
-`?>`
+`composer require mongodb/mongodb`
 
 **## ✅ 3. Starting MongoDB Server**
 On Windows:
