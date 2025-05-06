@@ -18,7 +18,7 @@ php -m | grep mongodb
 
 
 
-***
+
 ✅ 2. Use MongoDB in Plain PHP
 Install Composer library:
 
@@ -48,7 +48,7 @@ foreach ($result as $document) {
 }
 
 
-***
+
 ✅ 3. Starting MongoDB Server
 On Windows:
 Use the Command Prompt and run:
@@ -58,7 +58,7 @@ Use the Command Prompt and run:
 Or use MongoDB Compass if you prefer GUI.
 
 
-***
+
 
 ✅ 4. Basic config.php for MongoDB in PHP
 Create a config.php file like this:
