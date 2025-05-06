@@ -64,7 +64,7 @@ Or use MongoDB Compass if you prefer GUI.
 ✅ 4. Basic config.php for MongoDB in PHP
 Create a config.php file like this:
 
-php
+
 <?php
 require 'vendor/autoload.php'; // Ensure Composer autoload is included
 
@@ -77,6 +77,8 @@ return [
         'password' => '',  // Leave blank if not using auth
     ]
 ];
+?>
+
 ✅ 5. Connecting Using the Config File
 In your main file (e.g., index.php):
 
