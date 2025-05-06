@@ -75,3 +75,7 @@ In your main file (e.g., index.php):
     ``echo $doc['name'] ?? 'No name', "<br>";``
 ``}``
 ``?>``
+
+**## ✅ 6. Dont forget to include config.php always**
+
+Congrats you can now use mongodb as your database in PHP!!
