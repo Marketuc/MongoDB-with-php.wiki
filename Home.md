@@ -65,8 +65,6 @@ Or use MongoDB Compass if you prefer GUI.
 Create a config.php file like this:
 
 php
-Copy
-Edit
 <?php
 require 'vendor/autoload.php'; // Ensure Composer autoload is included
 
