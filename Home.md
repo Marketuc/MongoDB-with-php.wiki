@@ -25,6 +25,7 @@ Install Composer library:
 composer require mongodb/mongodb
 
 Example PHP code:
+
 <?php
 require 'vendor/autoload.php';
 
@@ -47,7 +48,7 @@ foreach ($result as $document) {
     echo $document['name'], "\n";
 }
 
-
+?>
 
 ✅ 3. Starting MongoDB Server
 On Windows:
