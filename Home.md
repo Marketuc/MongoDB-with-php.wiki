@@ -1,6 +1,6 @@
-How to use MongoDB as your database in php
+### **How to use MongoDB as your database in php**
 
-✅ 1.Install MongoDB (if not already installed)
+**## ✅ 1.Install MongoDB (if not already installed)**
 [Download MongoDB](https://www.mongodb.com/try/download/community) and follow your OS-specific installation instructions.
 
 Install PHP MongoDB extension
@@ -19,7 +19,7 @@ php -m | grep mongodb
 
 
 
-✅ 2. Use MongoDB in Plain PHP
+**## ✅ 2. Use MongoDB in Plain PHP**
 Install Composer library:
 
 composer require mongodb/mongodb
@@ -50,7 +50,7 @@ Example PHP code:
 
 `?>`
 
-✅ 3. Starting MongoDB Server
+**## ✅ 3. Starting MongoDB Server**
 On Windows:
 Use the Command Prompt and run:
 
@@ -61,7 +61,7 @@ Or use MongoDB Compass if you prefer GUI.
 
 
 
-✅ 4. Basic config.php for MongoDB in PHP
+**## ✅ 4. Basic config.php for MongoDB in PHP**
 Create a config.php file like this:
 
 
@@ -79,7 +79,7 @@ Create a config.php file like this:
 `];`
 `?>`
 
-✅ 5. Connecting Using the Config File
+**## ✅ 5. Connecting Using the Config File**
 In your main file (e.g., index.php):
 
 ``<?php``
